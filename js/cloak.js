@@ -105,7 +105,7 @@ export function openDisguisedBlank({ panicTo = null, leave = true } = {}) {
     d.title = title;
     const meta = d.createElement('meta');
     meta.name = 'viewport';
-    meta.content = 'width=device-width, initial-scale=1';
+    meta.content = 'width=device-width,initial-scale=1';
     d.head.appendChild(meta);
     const link = d.createElement('link');
     link.rel = 'icon';
