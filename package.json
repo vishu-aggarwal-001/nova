@@ -1,0 +1,9 @@
+{
+  "name": "nova",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NOVA — an all-in-one unblocked universe: proxy browser, tab cloaking, panic controls, games, music and tools.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
